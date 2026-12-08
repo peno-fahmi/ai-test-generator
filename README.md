@@ -14,13 +14,6 @@ This web application helps developers automatically create **Python unit tests**
 
 ---
 
-## Application View
-
-![Screenshot of the AI Test Generator Application](link_gambar_screenshot_anda.png)
-*(Replace `link_gambar_screenshot_anda.png` with the URL of your application's screenshot. You can upload it to GitHub or another online service.)*
-
----
-
 ## System Requirements
 
 Make sure your system meets the following requirements before running the application:
